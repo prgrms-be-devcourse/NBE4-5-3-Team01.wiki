@@ -30,7 +30,7 @@
 | GET         | `/user/getUsers`    | 유저 정보 api       | 현재 로그인한 유저의 정보를 가져온다.             |
 | GET         | `/user/byToken`     | 유저 조회 api       | 현재 로그인한 유저의 정보를 조회한다.             |
 | GET         | `/user/byCookie`    | 유저 조회 api       | 현재 로그인한 유저의 정보를 조회한다.             |
-
+| PATCH       | `/user/calendar-visibility` | 캘린더 공개 설정 변경 api | 현재 로그인한 유저의 캘린더 공개 설정을 변경한다. |
 ---
 
 ### Notification
